@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent model gate",
+    "description": "Choose allow, ask, or deny for each provider/model route used by subagents, from the Plugins page."
+  }
+}

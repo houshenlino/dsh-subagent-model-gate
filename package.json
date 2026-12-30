@@ -1,0 +1,56 @@
+{
+  "name": "dsh-subagent-model-gate",
+  "version": "0.1.4",
+  "description": "Per-model subagent gate: allow/ask/deny policies plus API model detection and catalog writing, from the Plugins page.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "subagent",
+    "model",
+    "approval",
+    "gate"
+  ],
+  "author": "houshenlin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houshenlino/dsh-subagent-model-gate.git"
+  },
+  "homepage": "https://github.com/houshenlino/dsh-subagent-model-gate#readme",
+  "bugs": {
+    "url": "https://github.com/houshenlino/dsh-subagent-model-gate/issues"
+  }
+}

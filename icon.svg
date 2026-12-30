@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Subagent model gate">
+  <rect width="128" height="128" rx="28" fill="#eef4ff"/>
+  <path d="M64 15 104 29v32c0 25-17 42-40 52-23-10-40-27-40-52V29z" fill="#2f6fed"/>
+  <path d="M45 47h38v9H45zm0 17h38v9H45zm0 17h38v9H45z" fill="#fff"/>
+</svg>

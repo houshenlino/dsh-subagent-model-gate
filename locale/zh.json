@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "子智能体模型闸门",
+    "description": "在插件页为子智能体使用的每个 provider/model 选择允许、审批或禁止。"
+  }
+}
